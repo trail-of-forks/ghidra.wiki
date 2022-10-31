@@ -6,9 +6,9 @@ Currently, branches are named according to the respective project they support.
 
 ### [Sleigh](https://github.com/lifting-bits/sleigh)
 
-`sleigh-HEAD-rebasing` - A branch to help regenerate patches for the rolling HEAD commits of upstream Ghidra. This branch is rebased to keep linear history. Patch conflicts should be resolved during rebasing. DO NOT SUBMODULE THIS BRANCH.
+[`sleigh-HEAD-rebasing`](https://github.com/trail-of-forks/ghidra/tree/sleigh-HEAD-rebasing) - A branch to help regenerate patches for the rolling HEAD commits of upstream Ghidra. This branch is rebased to keep linear history. Patch conflicts should be resolved during rebasing. DO NOT SUBMODULE THIS BRANCH.
 
-`sleigh-stable-rebasing` - A branch to help regenerate patches for each release of upstream Ghidra. This branch is rebased to keep linear history. Patch conflicts should be resolved during rebasing. DO NOT SUBMODULE THIS BRANCH.
+[`sleigh-stable-rebasing`](https://github.com/trail-of-forks/ghidra/tree/sleigh-stable-rebasing) - A branch to help regenerate patches for each release of upstream Ghidra. This branch is rebased to keep linear history. Patch conflicts should be resolved during rebasing. DO NOT SUBMODULE THIS BRANCH.
 
 These branches can be updated with `git rebase master` or `git rebase <latest_release_tag>`.
 

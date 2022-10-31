@@ -10,6 +10,8 @@ Currently, branches are named according to the respective project they support.
 
 [`sleigh-stable-rebasing`](https://github.com/trail-of-forks/ghidra/tree/sleigh-stable-rebasing) - A branch to help regenerate patches for each release of upstream Ghidra. This branch is rebased to keep linear history. Patch conflicts should be resolved during rebasing. DO NOT SUBMODULE THIS BRANCH.
 
+#### Managing
+
 These branches can be updated with `git rebase master` or `git rebase <latest_release_tag>`.
 
 They can also be created (initially) by
